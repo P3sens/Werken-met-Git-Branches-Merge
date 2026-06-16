@@ -1,2 +1,1 @@
-# Werken-met-Git-Branches-Merge
-Werken met Git Branches &amp; Merge
+Ik heb geleerd dat als ik het niet snap dat ik taylan voor hulp moet vragen
